@@ -212,6 +212,13 @@ DSH 的官方 Agent Teams 与本 bundle 互补，可在同一 profile 同时启�
 
 详细配置、HMR 验证与故障排查见 [`dsh/dsh-crew/README.md`](dsh/dsh-crew/README.md)；兼容性与维护检查见 [`dsh/README.md`](dsh/README.md)。
 
+## Orca Bot 极简团队模板（可选）
+
+仓库同时提供一套可复用的 [Orca Bot 极简团队模板](orca-bots/README.md)（`orca-bots/`），采用「每项目 1 个产研负责人 + 全局 1 个跨项目代码审查官 + Draft PR」协作模式，与现有 OpenCode / DSH 配置互不干扰：
+
+- [`orca-bots/产研负责人模版/`](orca-bots/产研负责人模版/README.md)：项目级产研负责人 Bot 模板（`SOUL.md`、`crew.roles.json` 与一键安装脚本）。
+- [`orca-bots/代码审查官模版/`](orca-bots/代码审查官模版/README.md)：全局只读跨项目代码审查官模板（`SOUL.md` 与安装脚本）。
+
 ## 工程维护
 
 该目录应作为独立 Git 工程维护。Agent、命令、插件、状态协议和文档都纳入版本控制；OpenCode 自动生成的 `.opencode/node_modules`、包清单与锁文件由根级 `.gitignore` 排除。

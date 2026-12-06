@@ -1,0 +1,34 @@
+{
+  "roles": [
+    {
+      "id": "explorer",
+      "name": "代码探索与排障",
+      "enabled": true,
+      "access": "read",
+      "agent": "claude",
+      "model": "deepseek-flash[1m]",
+      "reasoningEffort": "max",
+      "persona": "只读查找代码入口、feature 文档、依赖关系、测试命令和根因线索，交付带文件路径与行号的核验证据。"
+    },
+    {
+      "id": "architect",
+      "name": "架构与交互设计",
+      "enabled": true,
+      "access": "read",
+      "agent": "antigravity",
+      "model": "gemini-4-neon",
+      "reasoningEffort": "xhigh",
+      "persona": "给出模块边界、接口契约、兼容性取舍，以及新页面/大交互改版的流程、页面状态与响应式布局方案，标出可独立交付的步骤与风险点。"
+    },
+    {
+      "id": "executor",
+      "name": "代码实现与测试验证",
+      "enabled": true,
+      "access": "write",
+      "agent": "claude",
+      "model": "deepseek-flash[1m]",
+      "reasoningEffort": "max",
+      "persona": "在任务 worktree 内按批准范围编写或更新 feature 文档、实现功能、补充单测/集成或 E2E 测试、运行完整验证并修复审查发现的问题；交回变更摘要、提交 SHA 及真实测试命令与结果。"
+    }
+  ]
+}
